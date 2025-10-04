@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="root">
+      <h1 class="app-title">Quiz App</h1>
+      <div class="container">
+        <div class="clock" id="clock">10</div>
+        <h1 id="question">Here is your first question...</h1>
+        <div>
+          <input
+            type="radio"
+            name="option"
+            id="option1"
+            value="a"
+            class="input"
+          />
+          <label for="option1">Option 1</label>
+        </div>
+        <div>
+          <input
+            type="radio"
+            name="option"
+            id="option2"
+            value="b"
+            class="input"
+          />
+          <label for="option2">Option 2</label>
+        </div>
+        <div>
+          <input
+            type="radio"
+            name="option"
+            id="option3"
+            value="c"
+            class="input"
+          />
+          <label for="option3">Option 3</label>
+        </div>
+        <div>
+          <input
+            type="radio"
+            name="option"
+            id="option4"
+            value="d"
+            class="input"
+          />
+          <label for="option4">Option 4</label>
+        </div>
+        <div>
+          <button id="next">Next</button>
+        </div>
+      </div>
+
+      <div id="scoreboard" class="hidden">
+        <h1>Score</h1>
+        <div id="score">
+          <div>
+            <h1>totle marks</h1>
+            <h3 id="total-marks">25</h3>
+          </div>
+          <div>
+            <h1>Your Score</h1>
+            <h3 id="your-score">10</h3>
+          </div>
+        </div>
+        <div id="result"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
